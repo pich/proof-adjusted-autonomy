@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or reference Proof-Adjusted Autonomy, please cite it as below."
+title: "Proof-Adjusted Autonomy: A Decision Framework for AI Agents"
+abstract: >-
+  Proof-Adjusted Autonomy (PAA) is a metric for AI agent systems: the share of an
+  organization's completed work that an AI system executes without human intervention and
+  supports with independent, reliable and timely evidence. Defined as
+  PAA = P(A) x P(C|A) x P(R|A,C) x P(T|A,C,R). The unresolved remainder accumulates as Proof Debt.
+type: software
+version: "1.0"
+date-released: "2026-07-15"
+license: CC-BY-4.0
+url: "https://piszczek.pl/proof-adjusted-autonomy"
+repository-code: "https://github.com/pich/proof-adjusted-autonomy"
+keywords:
+  - proof-adjusted autonomy
+  - AI agents
+  - agent verification
+  - independent validation
+  - proof debt
+  - AI economics
+authors:
+  - family-names: Piszczek
+    given-names: Michał
+    orcid: "https://orcid.org/0009-0000-5182-5756"
+    affiliation: Archdesk
+    website: "https://piszczek.pl"
