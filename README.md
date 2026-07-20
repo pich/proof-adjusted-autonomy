@@ -86,6 +86,18 @@ Multiply the four factors.
 - [Who Owns Your Harness?](https://piszczek.pl/blog/who-owns-your-harness)
 - Full glossary: https://piszczek.pl/glossary
 
+## Discussed across the web
+
+Proof-Adjusted Autonomy appears, with canonical attribution to piszczek.pl, on:
+
+- Canonical hub: https://piszczek.pl/proof-adjusted-autonomy · launch essay: https://piszczek.pl/blog/proof-adjusted-autonomy
+- Medium: https://medium.com/@cdiamond
+- dev.to: https://dev.to/pich/proof-adjusted-autonomy-the-90-agent-is-a-616-agent-42jh
+- Hashnode: https://piszczek.hashnode.dev
+- Substack: https://michalpiszczek.substack.com
+- Sibling concept: https://github.com/pich/joule-wars
+- Wikidata (author entity): https://www.wikidata.org/wiki/Q140422536
+
 ## Citing
 
 See [`CITATION.cff`](CITATION.cff). Canonical, quotable with attribution to
