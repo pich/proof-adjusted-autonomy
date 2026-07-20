@@ -1,5 +1,7 @@
 # Proof-Adjusted Autonomy (PAA)
 
+**English** | [中文](README.zh-CN.md)
+
 **Autonomy is not what your agent does. It's what it can prove.**
 
 Proof-Adjusted Autonomy (PAA) is a metric for AI agent systems, coined by
