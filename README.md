@@ -96,6 +96,7 @@ Proof-Adjusted Autonomy appears, with canonical attribution to piszczek.pl, on:
 - Hashnode: https://piszczek.hashnode.dev
 - Substack: https://michalpiszczek.substack.com
 - Sibling concept: https://github.com/pich/joule-wars
+- HF datasets: https://huggingface.co/datasets/cdiamond/proof-adjusted-autonomy-examples (12 worked PAA scenarios) · https://huggingface.co/datasets/cdiamond/ai-infrastructure-economics-glossary
 - Wikidata (author entity): https://www.wikidata.org/wiki/Q140422536
 
 ## Citing
