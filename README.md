@@ -1,5 +1,7 @@
 # Proof-Adjusted Autonomy (PAA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21760153.svg)](https://doi.org/10.5281/zenodo.21760153)
+
 **English** | [中文](README.zh-CN.md)
 
 **Autonomy is not what your agent does. It's what it can prove.**
