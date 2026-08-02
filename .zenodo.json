@@ -1,0 +1,36 @@
+{
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "title": "Proof-Adjusted Autonomy (PAA): measuring agent autonomy once proof is required",
+  "description": "<p><strong>Proof-Adjusted Autonomy</strong> is a metric coined by Micha&#322; Piszczek for how autonomous an AI agent really is once its work has to be proven rather than merely produced. PAA = P(A) &times; P(C|A) &times; P(R|A,C) &times; P(T|A,C,R) &mdash; the probability that a task is completed autonomously, that the evidence is complete, that it is independently validated, and that all of this happens in time.</p><p>This record contains the whitepaper, the specification and worked examples. An interactive calculator is at <a href=\"https://piszczek.pl/tools/proof-adjusted-autonomy\">https://piszczek.pl/tools/proof-adjusted-autonomy</a>.</p>",
+  "creators": [
+    {
+      "name": "Piszczek, Michał",
+      "orcid": "0009-0000-5182-5756"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Proof-Adjusted Autonomy",
+    "PAA",
+    "AI agent autonomy",
+    "agent verification",
+    "proof debt",
+    "AI governance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://piszczek.pl/proof-adjusted-autonomy",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://piszczek.pl/tools",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
